@@ -9,7 +9,7 @@ public static class ElevatorPrefabBuilder
     private const string PrefabFolder = "Assets/Prefabs";
     private const string PrefabPath = "Assets/Prefabs/ElevatorRig.prefab";
 
-    [MenuItem("Tools/VRChat/Build Elevator Rig Prefab")]
+    [MenuItem("Tools/KershVRC/Build Elevator Rig Prefab")]
     public static void BuildPrefab()
     {
         if (EditorApplication.isCompiling || EditorApplication.isUpdating)
